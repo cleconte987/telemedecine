@@ -32,6 +32,7 @@ class Medecins(models.Model):
         string="Mode de consultation")
     telephone = fields.Char(string="Téléphone", placeholder="+33 690 20 30")
     email = fields.Char(string="Email", placeholder="exemple@yopmail.com")
+    directory_value = fields.Char()
 
 
 
